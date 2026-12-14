@@ -1,0 +1,10 @@
+{
+  "aois": {
+    "niepolomice_forest": [20.30, 50.07, 20.36, 50.10]
+  },
+  "item_ids": [
+    "REPLACE_WITH_BASELINE_ITEM_2024_SUMMER",
+    "REPLACE_WITH_ITEM_2025_SUMMER"
+  ],
+  "bands": ["nir", "swir16", "scl"]
+}

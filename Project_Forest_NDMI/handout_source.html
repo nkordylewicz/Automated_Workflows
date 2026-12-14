@@ -1,0 +1,107 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DejaVu Sans",sans-serif;color:#222;font-size:9.6pt;line-height:1.45}
+.page{width:297mm;height:210mm;padding:12mm 16mm 10mm;position:relative;page-break-after:always}
+.kicker{color:#0a6b5a;font-weight:bold;font-size:8.5pt}
+h1{font-weight:400;font-size:24pt;margin:1.5mm 0 2.5mm;color:#1d2a33}
+.lead{margin:0 0 4mm;max-width:250mm}
+h2{color:#0a6b5a;font-size:11pt;margin:0 0 2mm}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9mm;border-top:1px solid #cfdcd8;padding-top:3mm}
+.cols3 p{margin:0}
+.callout{background:#eef4f2;border-radius:3mm;padding:4mm 6mm;margin-top:5mm}
+.foot{position:absolute;bottom:7mm;left:16mm;right:16mm;border-top:1px solid #cfdcd8;text-align:right;font-size:7.5pt;color:#666;padding-top:1.5mm}
+.caption{font-size:7.8pt;color:#555;margin:1mm 0 3mm}
+.figs{display:flex;gap:6mm;align-items:flex-start}
+table{border-collapse:collapse;width:100%}
+td{border-top:1px solid #cfdcd8;padding:1.2mm 2mm 1.2mm 0;vertical-align:top}
+td.k{font-weight:bold;width:36mm;font-size:8.8pt}
+.two{display:grid;grid-template-columns:1.55fr 1fr;gap:9mm}
+.side h2{margin-top:3mm}
+.side p{margin:0 0 2mm}
+.mono{font-family:"DejaVu Sans Mono",monospace;font-size:8.3pt}
+</style></head><body>
+
+<div class="page">
+<div class="kicker">Automated Workflows in Satellite Image Processing &nbsp;/&nbsp; Group project</div>
+<h1>One result from Sentinel‑2 forest NDMI</h1>
+<p class="lead">Niepołomice Forest near Kraków, tile T34UDA. Each new usable leaf‑on scene updates the canopy moisture map and the area of candidate low‑moisture forest compared with a summer baseline.</p>
+<div class="figs">
+<svg width="345" height="270" viewBox="0 0 300 235" font-family="DejaVu Sans" font-size="9">
+  <text x="4" y="12" font-size="11">(a) NDMI map, latest accepted scene</text>
+  <rect x="20" y="22" width="220" height="170" fill="#cfe7c9" stroke="#555"/>
+  <path d="M20 22 h220 v60 q-60 20 -110 0 q-50 -18 -110 10z" fill="#9fd08f"/>
+  <path d="M20 150 q80 -25 220 5 v37 h-220z" fill="#e2efd9"/>
+  <path d="M150 95 l30 -8 l18 22 l-12 26 l-30 2 l-12 -20z" fill="#e7c58a" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 2"/>
+  <rect x="40" y="120" width="22" height="16" fill="#e7c58a" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="150" y="64" fill="#c0392b">low moisture</text>
+  <text x="150" y="75" fill="#c0392b">NDMI &lt; 0.10</text>
+  <defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b5651d"/><stop offset=".5" stop-color="#f3edc8"/><stop offset="1" stop-color="#1a7f4b"/></linearGradient></defs>
+  <rect x="250" y="22" width="12" height="170" fill="url(#g)" stroke="#555"/>
+  <text x="266" y="30">0.5</text><text x="266" y="110">0.1</text><text x="266" y="190">−0.2</text>
+  <text x="20" y="207">20 m pixels · AOI 20.30–20.36 E, 50.07–50.10 N</text>
+  <text x="20" y="220">Legend gives acquisition date and baseline date</text>
+</svg>
+<svg width="540" height="270" viewBox="0 0 470 235" font-family="DejaVu Sans" font-size="9">
+  <text x="4" y="12" font-size="11">(b) Low‑moisture area and median NDMI per scene</text>
+  <line x1="50" y1="190" x2="440" y2="190" stroke="#333"/><line x1="50" y1="25" x2="50" y2="190" stroke="#333"/>
+  <text x="12" y="110" transform="rotate(-90 12 110)" text-anchor="middle">low‑moisture area [ha]</text>
+  <text x="245" y="215" text-anchor="middle">acquisition date (UTC), leaf‑on season only</text>
+  <rect x="200" y="25" width="70" height="165" fill="#f1f1f1"/><text x="235" y="40" text-anchor="middle" fill="#777">winter gap</text>
+  <text x="235" y="52" text-anchor="middle" fill="#777">not eligible</text>
+  <line x1="80" y1="25" x2="80" y2="190" stroke="#555" stroke-dasharray="5 3"/><text x="84" y="35">baseline</text>
+  <line x1="50" y1="150" x2="440" y2="150" stroke="#2e86c1" stroke-dasharray="2 3"/><text x="370" y="145" fill="#2e86c1">baseline + 2 ha</text>
+  <polyline points="80,165 105,162 130,166 160,163 185,164" fill="none" stroke="#e67e22" stroke-width="1.6"/>
+  <polyline points="290,163 315,160 345,130 375,127 405,128" fill="none" stroke="#e67e22" stroke-width="1.6"/>
+  <g fill="#e67e22"><circle cx="80" cy="165" r="3"/><circle cx="105" cy="162" r="3"/><circle cx="130" cy="166" r="3"/><circle cx="160" cy="163" r="3"/><circle cx="185" cy="164" r="3"/><circle cx="290" cy="163" r="3"/><circle cx="315" cy="160" r="3"/><circle cx="345" cy="130" r="3"/><circle cx="375" cy="127" r="3"/><circle cx="405" cy="128" r="3"/></g>
+  <g fill="#aaa"><rect x="141" y="95" width="6" height="6"/><rect x="326" y="60" width="6" height="6"/></g>
+  <text x="150" y="92" fill="#888">withheld: valid fraction &lt; 0.70</text>
+  <text x="335" y="57" fill="#888">flagged: median shift &gt; 0.08</text>
+  <path d="M345 118 l0 -18 M375 118 l0 -18" stroke="#c0392b"/><text x="330" y="96" fill="#c0392b">2 accepted scenes → alarm</text>
+</svg>
+</div>
+<p class="caption">Sketch of the planned output, drawn before processing. Shapes and values are illustrative only and will be replaced by the first result from real Sentinel‑2 L2A scenes.<br>NDMI after Gao (1996), Remote Sens. Environ. 58, 257–266; forest harvest use after Wilson and Sader (2002), Remote Sens. Environ. 80, 385–396.</p>
+<div class="cols3">
+<div><h2>What to publish</h2><p>An NDMI map of the latest accepted scene with low‑moisture pixels outlined, and a series of low‑moisture area in ha and AOI median NDMI. Record the item ID, acquisition date, baseline date, threshold and attempt ID.</p></div>
+<div><h2>What to investigate</h2><p>Patches where NDMI falls below 0.10 after the baseline. Before calling it a clear‑cut, windthrow or dying stand, check the SCL layer and the true colour preview for missed thin cloud or shadow.</p></div>
+<div><h2>What to show during a gap</h2><p>Between 16 September and 14 May no scene is eligible. Keep the last accepted summer result with its date, age in days and the reason “outside leaf‑on season”.</p></div>
+</div>
+<div class="callout">If this were your forest, what would make you publish the next map, flag a scene for review, or send an analyst into the field?</div>
+<div class="foot">1 / 2</div>
+</div>
+
+<div class="page">
+<div class="kicker">Automated Workflows in Satellite Image Processing &nbsp;/&nbsp; Group project</div>
+<h1>Design of the forest NDMI product</h1>
+<p class="lead">Built on the existing <span class="mono">eo_processing</span> workflow with one extension file and two configs. Brief in <span class="mono">PRODUCT.md</span>; preliminary result from one real summer 2025 scene for the next lab.</p>
+<div class="two">
+<div>
+<h2>Brief</h2>
+<table>
+<tr><td class="k">Question and user</td><td>Has part of the Niepołomice Forest lost canopy moisture since the summer baseline? A forest analyst decides whether a patch needs a field visit.</td></tr>
+<tr><td class="k">Inputs and calculation</td><td>Sentinel‑2 L2A, tile T34UDA, B08, B11 and SCL at 20 m. NDMI = (NIR − SWIR16)/(NIR + SWIR16); low moisture where NDMI &lt; 0.10. Extension <span class="mono">forest_ndmi.py</span>.</td></tr>
+<tr><td class="k">Output</td><td>NDMI map (unitless, 20 m, tile UTM grid) and a plot of low‑moisture area [ha] and median NDMI against acquisition date (UTC), baseline marked.</td></tr>
+<tr><td class="k">Update rule</td><td>New L2A scene covering the AOI, 15 May to 15 September, tile cloud cover below 60 %. Fixed threshold so dates are comparable.</td></tr>
+<tr><td class="k">Quality rule</td><td>Missed thin cloud or shadow. Withhold if valid fraction &lt; 0.70; flag for review if AOI median NDMI differs from the season median by more than 0.08. Inspect SCL and preview.</td></tr>
+<tr><td class="k">First result</td><td>NDMI map and metrics for one real summer 2025 scene, linked to its attempt ID. The frozen batch manifest makes it repeatable.</td></tr>
+</table>
+</div>
+<div class="side">
+<h2>AOI and data</h2>
+<p>Niepołomice Forest, bbox 20.30, 50.07, 20.36, 50.10 (W, S, E, N), about 4 × 3 km. Baseline: one clear scene from summer 2024. Monitoring: summer 2025 scenes.</p>
+<h2>Optional email alert</h2>
+<p>Send once per event when two consecutive accepted scenes both show at least 2 ha (50 pixels) more low‑moisture area than the baseline. A withheld or flagged scene interrupts confirmation. Preview locally first.</p>
+<h2>Kept simple on purpose</h2>
+<p>All thresholds are trial parameters in the config, so they can follow the instructor’s milestones without code changes.</p>
+</div>
+</div>
+<h2 style="margin-top:2mm">Three milestones and the open house</h2>
+<table>
+<tr><td class="k">Regular QC</td><td>Run <span class="mono">assess</span> and <span class="mono">report</span> over all summer 2025 scenes; show one accepted scene and one withheld or flagged cloudy scene.</td></tr>
+<tr><td class="k">QC on demand</td><td>For a chosen date, explain its status from valid fraction, median NDMI shift, the rule that fired, the SCL layer and the preview.</td></tr>
+<tr><td class="k">Web interface</td><td>Report page with the latest accepted map, its observation date and age, and a link to its QC detail.</td></tr>
+<tr><td class="k">Open house</td><td>A peer picks a date, inspects mask and preview, and decides whether the low‑moisture patch is real.</td></tr>
+</table>
+<div class="foot">2 / 2</div>
+</div>
+</body></html>

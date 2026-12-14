@@ -1,0 +1,25 @@
+{
+  "database": "../work/forest/catalogue.sqlite",
+  "workspace": "../work/forest",
+  "max_attempts": 2,
+  "jobs": [
+    {
+      "member_id": "niepolomice_baseline",
+      "item_id": "REPLACE_WITH_BASELINE_ITEM_2024_SUMMER",
+      "aoi_bbox": [20.30, 50.07, 20.36, 50.10],
+      "product": "forest_ndmi",
+      "plugin": "../extensions/forest_ndmi.py",
+      "parameters": {"epsilon": 1e-06, "low_threshold": 0.10},
+      "preparation": {"resolution_m": 20, "mask_policy": "scl", "excluded_scl": [0, 1, 2, 3, 7, 8, 9, 10, 11]}
+    },
+    {
+      "member_id": "niepolomice_latest",
+      "item_id": "REPLACE_WITH_ITEM_2025_SUMMER",
+      "aoi_bbox": [20.30, 50.07, 20.36, 50.10],
+      "product": "forest_ndmi",
+      "plugin": "../extensions/forest_ndmi.py",
+      "parameters": {"epsilon": 1e-06, "low_threshold": 0.10},
+      "preparation": {"resolution_m": 20, "mask_policy": "scl", "excluded_scl": [0, 1, 2, 3, 7, 8, 9, 10, 11]}
+    }
+  ]
+}
