@@ -8,7 +8,7 @@ Outputs
   index         NDMI, unitless, NaN where the observation is not valid
   low_moisture  1 where NDMI < low_threshold (candidate disturbed / dry canopy), 0 otherwise, NaN unknown
 
-The low_threshold of 0.10 is a trial value. Healthy closed canopy in summer is usually well above it,
+The low_threshold of 0.10 is a trial value. Healthy closed tropical canopy in the dry season is usually well above it,
 bare soil, clear-cuts and dead stands are usually below it. Check it against a known clear-cut before use.
 """
 import numpy as np
