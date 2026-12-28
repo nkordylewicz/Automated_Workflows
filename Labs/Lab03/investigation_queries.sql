@@ -54,5 +54,28 @@ FROM download_attempts d LEFT JOIN artifacts f ON f.artifact_id=d.artifact_id;
 -- attempt and a succeeded nir attempt from the recovery run.
 
 -- Case B: show successful historical acquisition but current missing/corrupt location.
+-- Run on cases/missing/state/catalogue.sqlite (before recovery: catalogue_before_recovery.sqlite).
+
+-- B1. Attempt history: the historical success and the later operation that detected the loss.
+SELECT r.run_id, r.command, r.status AS run_status, a.asset_key,
+       d.status, d.stage, d.network_bytes, d.error_code, d.error_message, d.artifact_id
+FROM download_attempts d
+JOIN runs r USING(run_id)
+JOIN subset_requests s USING(subset_id)
+JOIN assets a USING(asset_id)
+ORDER BY d.started_at;
+
+-- B2. Bytes that existed (artifacts) vs their current availability (artifact_locations).
+SELECT a.asset_key, s.status AS request_status, f.artifact_id, f.sha256, f.size_bytes,
+       f.created_by_attempt_id, l.local_path, l.status AS location_status, l.checked_at
+FROM subset_requests s
+JOIN assets a USING(asset_id)
+JOIN artifacts f ON f.artifact_id=s.latest_artifact_id
+JOIN artifact_locations l ON l.artifact_id=f.artifact_id
+ORDER BY a.asset_key;
+
+-- After recovery, re-run B1 and B2: red gets a new succeeded attempt with the same
+-- artifact_id (same SHA-256), the original success stays unchanged, and the red
+-- location returns to 'available'.
 
 -- AOI identity: show one source band with separate requests for two AOIs.
