@@ -1,0 +1,26 @@
+database: C:\Users\Natalia\Automated_Workflows\Labs\Lab04\state\catalogue.sqlite
+science:
+  stage: ndvi_v1
+  grid_policy: require_match
+  scaling: reviewed_calibration
+  mask_policy: nodata_only
+  denominator_epsilon: 1.0e-06
+  min_valid_fraction: 0.1
+  # Reviewed by hand for these exact files (see CALIBRATION_REVIEW.md); not a rule for all Sentinel-2 data.
+  calibration:
+    red:
+      sha256: 8363a5d2259d08d542985156aae667a6d37211dad1900f8c836c93f055c60a2a
+      scale: 0.0001
+      offset: 0.0
+      evidence: 'Own Lab 3 subset of S2C_34UDA_20250605_0_L2A, AOI [19.91, 50.04, 19.94, 50.06]. Provider item states boa_offset_applied=true while asset metadata declare offset -0.1 (conflict described in Lab04 CALIBRATION_REVIEW.md). With offset -0.1, 77.8% of valid red pixels (DN < 1000) would have negative reflectance and NDVI would range from -921 to 655 (34256 of 47760 pixels outside [-1, 1]); with offset 0 NDVI ranges from -0.125 to 0.923. Pixel values equal the reviewed Lab04 fixture. Interpretation applies to this file hash only; no independent JP2 radiometric comparison.'
+    nir:
+      sha256: b8cf04708203ae6ee6a7306f4232b7a69370a397a14a05da1dd41bdb45bf0e49
+      scale: 0.0001
+      offset: 0.0
+      evidence: 'Own Lab 3 subset of S2C_34UDA_20250605_0_L2A, AOI [19.91, 50.04, 19.94, 50.06]. Provider item states boa_offset_applied=true while asset metadata declare offset -0.1 (conflict described in Lab04 CALIBRATION_REVIEW.md). Reviewed together with the red band: offset -0.1 yields physically impossible NDVI (-921 to 655), offset 0 yields -0.125 to 0.923. Pixel values equal the reviewed Lab04 fixture. Interpretation applies to this file hash only; no independent JP2 radiometric comparison.'
+  inputs:
+    red: input-59c9437e300a3549f75913bc0b4eeace6430e4be531fe988dded691a43ee71db
+    nir: input-dcfea4a7d5a3e6efc655301bc757ff7fe2477914191628bd3c8b81aabf39292e
+runtime:
+  output_dir: C:\Users\Natalia\Automated_Workflows\Labs\Lab04\outputs
+  log_dir: C:\Users\Natalia\Automated_Workflows\Labs\Lab04\logs
