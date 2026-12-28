@@ -79,3 +79,21 @@ ORDER BY a.asset_key;
 -- location returns to 'available'.
 
 -- AOI identity: show one source band with separate requests for two AOIs.
+-- Run on state/catalogue.sqlite after acquiring config/alternate_aoi.json.
+-- Each asset has two requests, and artifact_subset = subset_id proves each latest artifact
+-- belongs to its own request (different AOI, shape and file).
+SELECT a.asset_key, a.asset_id, s.subset_id, s.aoi_key,
+       json_extract(s.aoi_json,'$.bbox') AS bbox, s.status, s.latest_artifact_id,
+       f.subset_id AS artifact_subset, json_extract(f.raster_json,'$.shape') AS shape,
+       f.size_bytes, l.local_path
+FROM subset_requests s
+JOIN assets a USING(asset_id)
+JOIN artifacts f ON f.artifact_id=s.latest_artifact_id
+JOIN artifact_locations l ON l.artifact_id=f.artifact_id
+ORDER BY a.asset_key, s.aoi_key;
+
+-- Number of AOI requests per source asset (2 each after the alternate acquisition).
+SELECT a.asset_key, a.asset_id, COUNT(*) AS requests
+FROM subset_requests s JOIN assets a USING(asset_id)
+GROUP BY a.asset_id
+ORDER BY a.asset_key;
