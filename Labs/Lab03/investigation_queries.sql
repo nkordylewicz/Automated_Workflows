@@ -23,6 +23,35 @@ JOIN artifact_locations l USING(artifact_id)
 ORDER BY a.asset_key, l.checked_at;
 
 -- Case A: show failed band, partial success and the later recovery history.
+-- Run on cases/network/state/catalogue.sqlite (before recovery: catalogue_before_recovery.sqlite).
+
+-- A1. Failed run, failed band, failure stage and bytes received (all attempts, oldest first).
+SELECT r.run_id, r.status AS run_status, a.asset_key, d.status, d.stage,
+       d.network_bytes, d.http_status, d.error_code, d.error_message
+FROM download_attempts d
+JOIN runs r USING(run_id)
+JOIN subset_requests s USING(subset_id)
+JOIN assets a USING(asset_id)
+ORDER BY d.started_at;
+
+-- A2. Which band has an artifact and which has none (LEFT JOIN keeps the band without one).
+SELECT a.asset_key, s.status AS request_status, s.latest_artifact_id,
+       f.size_bytes, l.status AS location_status, l.local_path
+FROM subset_requests s
+JOIN assets a USING(asset_id)
+LEFT JOIN artifacts f ON f.artifact_id=s.latest_artifact_id
+LEFT JOIN artifact_locations l ON l.artifact_id=f.artifact_id
+ORDER BY a.asset_key;
+
+-- A3. An INNER JOIN to artifacts hides the failed attempt (1 row vs 2 with LEFT JOIN).
+SELECT 'INNER JOIN artifacts' AS join_type, COUNT(*) AS attempts
+FROM download_attempts d JOIN artifacts f ON f.artifact_id=d.artifact_id
+UNION ALL
+SELECT 'LEFT JOIN artifacts', COUNT(*)
+FROM download_attempts d LEFT JOIN artifacts f ON f.artifact_id=d.artifact_id;
+
+-- After recovery, re-run A1: the failed nir row is unchanged, followed by a reused red
+-- attempt and a succeeded nir attempt from the recovery run.
 
 -- Case B: show successful historical acquisition but current missing/corrupt location.
 
