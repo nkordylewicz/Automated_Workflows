@@ -1,7 +1,7 @@
 {
   "batch_id": "batch-0ddaa57a25efd0eb8f3cf388c1fabf34c670338786ab4c806c76467e4e7d1d81",
   "query_version": "lab05_queries_v1",
-  "generated_at": "2026-12-30T09:34:36.390470Z",
+  "generated_at": "2026-12-30T11:09:39.271248Z",
   "membership_sha256": "0ddaa57a25efd0eb8f3cf388c1fabf34c670338786ab4c806c76467e4e7d1d81",
   "summary": {
     "expected": 6,
@@ -36,17 +36,17 @@
       "request_id": "request-dfa63c59a1a8424ec15f5f421aaa1572ab2fcc69c8f9b878627a544b91d792ed",
       "observation_id": 26,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.552147Z",
+      "observed_at": "2026-12-30T11:09:38.503327Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+      "attempt_id": "attempt-296b846499c5452880b05b1971533081",
       "evidence": {
-        "artifact_id": "output-891d6f7af6cf99c1242b517e9b170f5c0dcb14d687135ba1bd6628db2e610020",
-        "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+        "artifact_id": "output-2220ebebb1986c6b1dec26fd8e0479f572f9ae232cea3b2d304901d4b655e81a",
+        "attempt_id": "attempt-296b846499c5452880b05b1971533081",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+            "attempt_id": "attempt-296b846499c5452880b05b1971533081",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -55,17 +55,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "ffd00969ca284c0e1c005ca9adaad74a0509d38fb6dc82014e0d6883781031f2",
+            "actual_sha256": "21a4d82859aab8f4861933a8fa9b8e28bab77ef952984854dfa14de9ba9a4f0e",
             "actual_size_bytes": 163957,
-            "artifact_id": "output-891d6f7af6cf99c1242b517e9b170f5c0dcb14d687135ba1bd6628db2e610020",
-            "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+            "artifact_id": "output-2220ebebb1986c6b1dec26fd8e0479f572f9ae232cea3b2d304901d4b655e81a",
+            "attempt_id": "attempt-296b846499c5452880b05b1971533081",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.549392Z",
+            "checked_at": "2026-12-30T11:09:38.501940Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-c14c4533a7e3469b8e5e1642054a2e71.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-296b846499c5452880b05b1971533081.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-dfa63c59a1a8424ec15f5f421aaa1572ab2fcc69c8f9b878627a544b91d792ed",
-            "sha256": "ffd00969ca284c0e1c005ca9adaad74a0509d38fb6dc82014e0d6883781031f2",
+            "sha256": "21a4d82859aab8f4861933a8fa9b8e28bab77ef952984854dfa14de9ba9a4f0e",
             "size_bytes": 163957,
             "validation": {
               "cloud_screened": false,
@@ -247,11 +247,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-891d6f7af6cf99c1242b517e9b170f5c0dcb14d687135ba1bd6628db2e610020",
-            "checked_at": "2026-12-30T09:25:32.542503Z",
+            "artifact_id": "output-2220ebebb1986c6b1dec26fd8e0479f572f9ae232cea3b2d304901d4b655e81a",
+            "checked_at": "2026-12-30T11:09:38.497750Z",
             "error": null,
-            "location_id": "6781942a9853d57ced29a9cb7b8db03f606a8026170556ee6f3371fee6871129",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-c14c4533a7e3469b8e5e1642054a2e71.ndvi.tif",
+            "location_id": "67328846f6a15388130ddd4aafad9f5eec9f45526c2f8fa37c463a0dcb8f7abc",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-296b846499c5452880b05b1971533081.ndvi.tif",
             "status": "available"
           }
         ],
@@ -261,17 +261,17 @@
         "rejected_results": [],
         "request_id": "request-dfa63c59a1a8424ec15f5f421aaa1572ab2fcc69c8f9b878627a544b91d792ed",
         "result": {
-          "actual_sha256": "ffd00969ca284c0e1c005ca9adaad74a0509d38fb6dc82014e0d6883781031f2",
+          "actual_sha256": "21a4d82859aab8f4861933a8fa9b8e28bab77ef952984854dfa14de9ba9a4f0e",
           "actual_size_bytes": 163957,
-          "artifact_id": "output-891d6f7af6cf99c1242b517e9b170f5c0dcb14d687135ba1bd6628db2e610020",
-          "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+          "artifact_id": "output-2220ebebb1986c6b1dec26fd8e0479f572f9ae232cea3b2d304901d4b655e81a",
+          "attempt_id": "attempt-296b846499c5452880b05b1971533081",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.549392Z",
+          "checked_at": "2026-12-30T11:09:38.501940Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-c14c4533a7e3469b8e5e1642054a2e71.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-296b846499c5452880b05b1971533081.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-dfa63c59a1a8424ec15f5f421aaa1572ab2fcc69c8f9b878627a544b91d792ed",
-          "sha256": "ffd00969ca284c0e1c005ca9adaad74a0509d38fb6dc82014e0d6883781031f2",
+          "sha256": "21a4d82859aab8f4861933a8fa9b8e28bab77ef952984854dfa14de9ba9a4f0e",
           "size_bytes": 163957,
           "validation": {
             "cloud_screened": false,
@@ -304,7 +304,7 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.83574
+      "age_seconds": 0.766942
     },
     {
       "member_id": "S2A_T34UDA_20250604T094637_L2A-river",
@@ -312,17 +312,17 @@
       "request_id": "request-2c639ed0f2746bc1563146ecc9da71108f693460f3c55197850a271db0a87aaa",
       "observation_id": 25,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.528050Z",
+      "observed_at": "2026-12-30T11:09:38.484254Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+      "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
       "evidence": {
-        "artifact_id": "output-93105520ca2c1ace3dd26a6cc7eebb55795ce2903430cc2851b4002c42cad5cc",
-        "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+        "artifact_id": "output-92ccc3cbf0c26794d5ab891b51dc2685cddba51de77d755824896013ae313e30",
+        "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+            "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -331,17 +331,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "244d2b26c9e4e24b3543d0abc180c04aa2020b8f0a7bd523dfa4eac3b57d575e",
+            "actual_sha256": "10facc7250bd654f9459472f3db7cdd45848e748c10c78885ddd9a6e77bfd6c4",
             "actual_size_bytes": 161789,
-            "artifact_id": "output-93105520ca2c1ace3dd26a6cc7eebb55795ce2903430cc2851b4002c42cad5cc",
-            "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+            "artifact_id": "output-92ccc3cbf0c26794d5ab891b51dc2685cddba51de77d755824896013ae313e30",
+            "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.525521Z",
+            "checked_at": "2026-12-30T11:09:38.482853Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-29c375b913fb47179ddcf14a762a22f2.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-6271a97b0ae54be8943d89317e9cf83a.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-2c639ed0f2746bc1563146ecc9da71108f693460f3c55197850a271db0a87aaa",
-            "sha256": "244d2b26c9e4e24b3543d0abc180c04aa2020b8f0a7bd523dfa4eac3b57d575e",
+            "sha256": "10facc7250bd654f9459472f3db7cdd45848e748c10c78885ddd9a6e77bfd6c4",
             "size_bytes": 161789,
             "validation": {
               "cloud_screened": false,
@@ -523,11 +523,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-93105520ca2c1ace3dd26a6cc7eebb55795ce2903430cc2851b4002c42cad5cc",
-            "checked_at": "2026-12-30T09:25:32.518180Z",
+            "artifact_id": "output-92ccc3cbf0c26794d5ab891b51dc2685cddba51de77d755824896013ae313e30",
+            "checked_at": "2026-12-30T11:09:38.478703Z",
             "error": null,
-            "location_id": "ab69b60b1f484948387d7a1194dd39e68351076552116957813609130acc3375",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-29c375b913fb47179ddcf14a762a22f2.ndvi.tif",
+            "location_id": "f777f7459654f1586aec12b6be1c9ec82a2a2b84328290c32aefafe17bb50328",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-6271a97b0ae54be8943d89317e9cf83a.ndvi.tif",
             "status": "available"
           }
         ],
@@ -537,17 +537,17 @@
         "rejected_results": [],
         "request_id": "request-2c639ed0f2746bc1563146ecc9da71108f693460f3c55197850a271db0a87aaa",
         "result": {
-          "actual_sha256": "244d2b26c9e4e24b3543d0abc180c04aa2020b8f0a7bd523dfa4eac3b57d575e",
+          "actual_sha256": "10facc7250bd654f9459472f3db7cdd45848e748c10c78885ddd9a6e77bfd6c4",
           "actual_size_bytes": 161789,
-          "artifact_id": "output-93105520ca2c1ace3dd26a6cc7eebb55795ce2903430cc2851b4002c42cad5cc",
-          "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+          "artifact_id": "output-92ccc3cbf0c26794d5ab891b51dc2685cddba51de77d755824896013ae313e30",
+          "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.525521Z",
+          "checked_at": "2026-12-30T11:09:38.482853Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-29c375b913fb47179ddcf14a762a22f2.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-6271a97b0ae54be8943d89317e9cf83a.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-2c639ed0f2746bc1563146ecc9da71108f693460f3c55197850a271db0a87aaa",
-          "sha256": "244d2b26c9e4e24b3543d0abc180c04aa2020b8f0a7bd523dfa4eac3b57d575e",
+          "sha256": "10facc7250bd654f9459472f3db7cdd45848e748c10c78885ddd9a6e77bfd6c4",
           "size_bytes": 161789,
           "validation": {
             "cloud_screened": false,
@@ -580,7 +580,7 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.859837
+      "age_seconds": 0.786015
     },
     {
       "member_id": "S2B_T34UDA_20250610T095316_L2A-east",
@@ -588,17 +588,17 @@
       "request_id": "request-91fa4d82527f4cce9b0a532f6484bdf0888ba2a377a3cc01b15e521145f8093b",
       "observation_id": 30,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.665999Z",
+      "observed_at": "2026-12-30T11:09:38.581306Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+      "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
       "evidence": {
-        "artifact_id": "output-349a1182ecf200e9d4eaa3320cdb965043ee8095a862d2721ca650a1d3abcd87",
-        "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+        "artifact_id": "output-2e3c2bc70a1421294b02c864e90d12c1bc008948f63f4290a549af0085c76eb0",
+        "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+            "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -607,17 +607,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "279e438f5f0d5c73f8561022815c09e296e12f7d4e13c570d8611d18dbcb5079",
+            "actual_sha256": "489782d409e58a31cfad0c650b1e4ba452d220ac75241fe2d4e69e7dbc36172c",
             "actual_size_bytes": 162695,
-            "artifact_id": "output-349a1182ecf200e9d4eaa3320cdb965043ee8095a862d2721ca650a1d3abcd87",
-            "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+            "artifact_id": "output-2e3c2bc70a1421294b02c864e90d12c1bc008948f63f4290a549af0085c76eb0",
+            "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.662731Z",
+            "checked_at": "2026-12-30T11:09:38.579788Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-4083be12a1d941cc97c3f78f220ab998.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-9e68a445db6e45339cae36d86f4538ca.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-91fa4d82527f4cce9b0a532f6484bdf0888ba2a377a3cc01b15e521145f8093b",
-            "sha256": "279e438f5f0d5c73f8561022815c09e296e12f7d4e13c570d8611d18dbcb5079",
+            "sha256": "489782d409e58a31cfad0c650b1e4ba452d220ac75241fe2d4e69e7dbc36172c",
             "size_bytes": 162695,
             "validation": {
               "cloud_screened": false,
@@ -799,11 +799,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-349a1182ecf200e9d4eaa3320cdb965043ee8095a862d2721ca650a1d3abcd87",
-            "checked_at": "2026-12-30T09:25:32.653020Z",
+            "artifact_id": "output-2e3c2bc70a1421294b02c864e90d12c1bc008948f63f4290a549af0085c76eb0",
+            "checked_at": "2026-12-30T11:09:38.575349Z",
             "error": null,
-            "location_id": "9eee2426190344e1ff4b75be519c184932d27a99229ca0bec225d7ab7f088f03",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-4083be12a1d941cc97c3f78f220ab998.ndvi.tif",
+            "location_id": "3d46aae10164fe16d1f0f54cbcc465d7e868a8d26931fac411f4ef53ffc7996a",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-9e68a445db6e45339cae36d86f4538ca.ndvi.tif",
             "status": "available"
           }
         ],
@@ -813,17 +813,17 @@
         "rejected_results": [],
         "request_id": "request-91fa4d82527f4cce9b0a532f6484bdf0888ba2a377a3cc01b15e521145f8093b",
         "result": {
-          "actual_sha256": "279e438f5f0d5c73f8561022815c09e296e12f7d4e13c570d8611d18dbcb5079",
+          "actual_sha256": "489782d409e58a31cfad0c650b1e4ba452d220ac75241fe2d4e69e7dbc36172c",
           "actual_size_bytes": 162695,
-          "artifact_id": "output-349a1182ecf200e9d4eaa3320cdb965043ee8095a862d2721ca650a1d3abcd87",
-          "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+          "artifact_id": "output-2e3c2bc70a1421294b02c864e90d12c1bc008948f63f4290a549af0085c76eb0",
+          "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.662731Z",
+          "checked_at": "2026-12-30T11:09:38.579788Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-4083be12a1d941cc97c3f78f220ab998.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-9e68a445db6e45339cae36d86f4538ca.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-91fa4d82527f4cce9b0a532f6484bdf0888ba2a377a3cc01b15e521145f8093b",
-          "sha256": "279e438f5f0d5c73f8561022815c09e296e12f7d4e13c570d8611d18dbcb5079",
+          "sha256": "489782d409e58a31cfad0c650b1e4ba452d220ac75241fe2d4e69e7dbc36172c",
           "size_bytes": 162695,
           "validation": {
             "cloud_screened": false,
@@ -856,7 +856,7 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.721888
+      "age_seconds": 0.688963
     },
     {
       "member_id": "S2B_T34UDA_20250610T095316_L2A-river",
@@ -864,17 +864,17 @@
       "request_id": "request-73cec808b8090ac92516d2fa6c162c4afb9ab0a688892fb97fa2e87900971ea5",
       "observation_id": 29,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.634312Z",
+      "observed_at": "2026-12-30T11:09:38.561348Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+      "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
       "evidence": {
-        "artifact_id": "output-8412daed24a0f4574aea67acd3c704a34f908a840e6739f4ccc782affe0fd39a",
-        "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+        "artifact_id": "output-1be3ca7899b207fb29fb7edc48b173552db44cf220c96345f89ccfa6d86acd21",
+        "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+            "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -883,17 +883,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "df02e32361c686d8df4adf973379bf673a57bdcc2603a0158d022e675133ce77",
+            "actual_sha256": "c8dee7f2d1f5f3da013fe0e8b08b3fa11f27cf6cd5d3acd1329c47e8fb068b7c",
             "actual_size_bytes": 161279,
-            "artifact_id": "output-8412daed24a0f4574aea67acd3c704a34f908a840e6739f4ccc782affe0fd39a",
-            "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+            "artifact_id": "output-1be3ca7899b207fb29fb7edc48b173552db44cf220c96345f89ccfa6d86acd21",
+            "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.631073Z",
+            "checked_at": "2026-12-30T11:09:38.559866Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-a1736898a98949cf9fa281119b4d2b28.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-73cec808b8090ac92516d2fa6c162c4afb9ab0a688892fb97fa2e87900971ea5",
-            "sha256": "df02e32361c686d8df4adf973379bf673a57bdcc2603a0158d022e675133ce77",
+            "sha256": "c8dee7f2d1f5f3da013fe0e8b08b3fa11f27cf6cd5d3acd1329c47e8fb068b7c",
             "size_bytes": 161279,
             "validation": {
               "cloud_screened": false,
@@ -1075,11 +1075,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-8412daed24a0f4574aea67acd3c704a34f908a840e6739f4ccc782affe0fd39a",
-            "checked_at": "2026-12-30T09:25:32.621279Z",
+            "artifact_id": "output-1be3ca7899b207fb29fb7edc48b173552db44cf220c96345f89ccfa6d86acd21",
+            "checked_at": "2026-12-30T11:09:38.555258Z",
             "error": null,
-            "location_id": "22bd997878f8f64141b61dd66cd5c07efdf13595e0eedcc148f5968a4888f523",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.ndvi.tif",
+            "location_id": "4bcab290d1eb67cdfcab591740899b7d3eda551ea5cbf8e375b1d591a848b8cd",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-a1736898a98949cf9fa281119b4d2b28.ndvi.tif",
             "status": "available"
           }
         ],
@@ -1089,17 +1089,17 @@
         "rejected_results": [],
         "request_id": "request-73cec808b8090ac92516d2fa6c162c4afb9ab0a688892fb97fa2e87900971ea5",
         "result": {
-          "actual_sha256": "df02e32361c686d8df4adf973379bf673a57bdcc2603a0158d022e675133ce77",
+          "actual_sha256": "c8dee7f2d1f5f3da013fe0e8b08b3fa11f27cf6cd5d3acd1329c47e8fb068b7c",
           "actual_size_bytes": 161279,
-          "artifact_id": "output-8412daed24a0f4574aea67acd3c704a34f908a840e6739f4ccc782affe0fd39a",
-          "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+          "artifact_id": "output-1be3ca7899b207fb29fb7edc48b173552db44cf220c96345f89ccfa6d86acd21",
+          "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.631073Z",
+          "checked_at": "2026-12-30T11:09:38.559866Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-a1736898a98949cf9fa281119b4d2b28.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-73cec808b8090ac92516d2fa6c162c4afb9ab0a688892fb97fa2e87900971ea5",
-          "sha256": "df02e32361c686d8df4adf973379bf673a57bdcc2603a0158d022e675133ce77",
+          "sha256": "c8dee7f2d1f5f3da013fe0e8b08b3fa11f27cf6cd5d3acd1329c47e8fb068b7c",
           "size_bytes": 161279,
           "validation": {
             "cloud_screened": false,
@@ -1132,7 +1132,7 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.753575
+      "age_seconds": 0.708921
     },
     {
       "member_id": "S2C_T34UDA_20250605T095638_L2A-east",
@@ -1140,17 +1140,17 @@
       "request_id": "request-8848a7e0155a5be6257af97637d9b954f492f0abaf648a0b218d7c24baaa5816",
       "observation_id": 28,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.603766Z",
+      "observed_at": "2026-12-30T11:09:38.541930Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+      "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
       "evidence": {
-        "artifact_id": "output-9e0fc8a2b3eee9dd1b63c629326e8e22fa23f857f2e3d45cae392b3ff626878b",
-        "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+        "artifact_id": "output-20808233dbdb7c1f7ff3d0d4c62c8d4cba524622db52035ea5b4fdda5fe0b997",
+        "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+            "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -1159,17 +1159,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "2e5cfbacf44bf3ba0a2022ae18e75b17879cb8152d83cd5e9ef3df75ab9af729",
+            "actual_sha256": "ce1398ca22d3e38ec758f698889cefb5dde071be93581fa54b9b5b5563969d38",
             "actual_size_bytes": 161969,
-            "artifact_id": "output-9e0fc8a2b3eee9dd1b63c629326e8e22fa23f857f2e3d45cae392b3ff626878b",
-            "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+            "artifact_id": "output-20808233dbdb7c1f7ff3d0d4c62c8d4cba524622db52035ea5b4fdda5fe0b997",
+            "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.599248Z",
+            "checked_at": "2026-12-30T11:09:38.540456Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-cfabb6b72fac45e6b8538e96aeb7fa35.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-f85d33c944f94e8e861e8828bb439541.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-8848a7e0155a5be6257af97637d9b954f492f0abaf648a0b218d7c24baaa5816",
-            "sha256": "2e5cfbacf44bf3ba0a2022ae18e75b17879cb8152d83cd5e9ef3df75ab9af729",
+            "sha256": "ce1398ca22d3e38ec758f698889cefb5dde071be93581fa54b9b5b5563969d38",
             "size_bytes": 161969,
             "validation": {
               "cloud_screened": false,
@@ -1351,11 +1351,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-9e0fc8a2b3eee9dd1b63c629326e8e22fa23f857f2e3d45cae392b3ff626878b",
-            "checked_at": "2026-12-30T09:25:32.589337Z",
+            "artifact_id": "output-20808233dbdb7c1f7ff3d0d4c62c8d4cba524622db52035ea5b4fdda5fe0b997",
+            "checked_at": "2026-12-30T11:09:38.535922Z",
             "error": null,
-            "location_id": "1395eb2b11b77b814887fead0516d504dfdbfc4357ab2c2603e58171282802b1",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-cfabb6b72fac45e6b8538e96aeb7fa35.ndvi.tif",
+            "location_id": "9528230f5839282b63fcfd01b644974d221bc86b7f35bc5f3b48a19b9c2fe9ac",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-f85d33c944f94e8e861e8828bb439541.ndvi.tif",
             "status": "available"
           }
         ],
@@ -1365,17 +1365,17 @@
         "rejected_results": [],
         "request_id": "request-8848a7e0155a5be6257af97637d9b954f492f0abaf648a0b218d7c24baaa5816",
         "result": {
-          "actual_sha256": "2e5cfbacf44bf3ba0a2022ae18e75b17879cb8152d83cd5e9ef3df75ab9af729",
+          "actual_sha256": "ce1398ca22d3e38ec758f698889cefb5dde071be93581fa54b9b5b5563969d38",
           "actual_size_bytes": 161969,
-          "artifact_id": "output-9e0fc8a2b3eee9dd1b63c629326e8e22fa23f857f2e3d45cae392b3ff626878b",
-          "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+          "artifact_id": "output-20808233dbdb7c1f7ff3d0d4c62c8d4cba524622db52035ea5b4fdda5fe0b997",
+          "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.599248Z",
+          "checked_at": "2026-12-30T11:09:38.540456Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-cfabb6b72fac45e6b8538e96aeb7fa35.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-f85d33c944f94e8e861e8828bb439541.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-8848a7e0155a5be6257af97637d9b954f492f0abaf648a0b218d7c24baaa5816",
-          "sha256": "2e5cfbacf44bf3ba0a2022ae18e75b17879cb8152d83cd5e9ef3df75ab9af729",
+          "sha256": "ce1398ca22d3e38ec758f698889cefb5dde071be93581fa54b9b5b5563969d38",
           "size_bytes": 161969,
           "validation": {
             "cloud_screened": false,
@@ -1408,7 +1408,7 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.784121
+      "age_seconds": 0.728339
     },
     {
       "member_id": "S2C_T34UDA_20250605T095638_L2A-river",
@@ -1416,17 +1416,17 @@
       "request_id": "request-b601ac6292ad8e872b3cfa8b9d224b76c9bc73facbc970dff403c6b872ad9cf5",
       "observation_id": 27,
       "state": "complete",
-      "observed_at": "2026-12-30T09:25:32.573816Z",
+      "observed_at": "2026-12-30T11:09:38.522144Z",
       "reason": "Output verified: catalogue link, bytes, grid and provenance tags",
-      "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+      "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
       "evidence": {
-        "artifact_id": "output-a49ed365dec77a329c561a9f02d5098a37d834d8f12730e59c1db223865565f9",
-        "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+        "artifact_id": "output-49d002cd8f7fc3cc9b9a6d944b70980031798cb4664f271f365df5efa48c5b6b",
+        "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
         "context": {
           "active_attempt": null,
           "attempts_used": 1,
           "last_attempt": {
-            "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+            "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
             "error_code": null,
             "error_message": null,
             "status": "succeeded"
@@ -1435,17 +1435,17 @@
           "missing_inputs": [],
           "validation_error": null,
           "verified_result": {
-            "actual_sha256": "b0afdee0f30d5b423678cead228adec6bf1a6b477e994591734cc9c9aa565f84",
+            "actual_sha256": "51f2faddc8b4efef09260acfd2cb7ca567459288ffd6be5e5b2bdf4ef3ea476c",
             "actual_size_bytes": 160707,
-            "artifact_id": "output-a49ed365dec77a329c561a9f02d5098a37d834d8f12730e59c1db223865565f9",
-            "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+            "artifact_id": "output-49d002cd8f7fc3cc9b9a6d944b70980031798cb4664f271f365df5efa48c5b6b",
+            "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
             "catalogue_link_verified": true,
-            "checked_at": "2026-12-30T09:25:32.571976Z",
+            "checked_at": "2026-12-30T11:09:38.520638Z",
             "grid_verified": true,
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-b37e2aac34804d8ca80f7217b40ee343.ndvi.tif",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-3fa031010d27493c834e121f4b20898f.ndvi.tif",
             "provenance_verified": true,
             "request_id": "request-b601ac6292ad8e872b3cfa8b9d224b76c9bc73facbc970dff403c6b872ad9cf5",
-            "sha256": "b0afdee0f30d5b423678cead228adec6bf1a6b477e994591734cc9c9aa565f84",
+            "sha256": "51f2faddc8b4efef09260acfd2cb7ca567459288ffd6be5e5b2bdf4ef3ea476c",
             "size_bytes": 160707,
             "validation": {
               "cloud_screened": false,
@@ -1627,11 +1627,11 @@
         ],
         "location_checks": [
           {
-            "artifact_id": "output-a49ed365dec77a329c561a9f02d5098a37d834d8f12730e59c1db223865565f9",
-            "checked_at": "2026-12-30T09:25:32.566612Z",
+            "artifact_id": "output-49d002cd8f7fc3cc9b9a6d944b70980031798cb4664f271f365df5efa48c5b6b",
+            "checked_at": "2026-12-30T11:09:38.516252Z",
             "error": null,
-            "location_id": "52374b8d5c88607fb17b0448830daf48508800ee4ddea31aee794c5aed815605",
-            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-b37e2aac34804d8ca80f7217b40ee343.ndvi.tif",
+            "location_id": "8811a784e679a33f7fff1f4c3c6ba26311ae8a67c4aee6f843b0e94a2cb5105e",
+            "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-3fa031010d27493c834e121f4b20898f.ndvi.tif",
             "status": "available"
           }
         ],
@@ -1641,17 +1641,17 @@
         "rejected_results": [],
         "request_id": "request-b601ac6292ad8e872b3cfa8b9d224b76c9bc73facbc970dff403c6b872ad9cf5",
         "result": {
-          "actual_sha256": "b0afdee0f30d5b423678cead228adec6bf1a6b477e994591734cc9c9aa565f84",
+          "actual_sha256": "51f2faddc8b4efef09260acfd2cb7ca567459288ffd6be5e5b2bdf4ef3ea476c",
           "actual_size_bytes": 160707,
-          "artifact_id": "output-a49ed365dec77a329c561a9f02d5098a37d834d8f12730e59c1db223865565f9",
-          "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+          "artifact_id": "output-49d002cd8f7fc3cc9b9a6d944b70980031798cb4664f271f365df5efa48c5b6b",
+          "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
           "catalogue_link_verified": true,
-          "checked_at": "2026-12-30T09:25:32.571976Z",
+          "checked_at": "2026-12-30T11:09:38.520638Z",
           "grid_verified": true,
-          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-b37e2aac34804d8ca80f7217b40ee343.ndvi.tif",
+          "path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-3fa031010d27493c834e121f4b20898f.ndvi.tif",
           "provenance_verified": true,
           "request_id": "request-b601ac6292ad8e872b3cfa8b9d224b76c9bc73facbc970dff403c6b872ad9cf5",
-          "sha256": "b0afdee0f30d5b423678cead228adec6bf1a6b477e994591734cc9c9aa565f84",
+          "sha256": "51f2faddc8b4efef09260acfd2cb7ca567459288ffd6be5e5b2bdf4ef3ea476c",
           "size_bytes": 160707,
           "validation": {
             "cloud_screened": false,
@@ -1684,92 +1684,92 @@
         },
         "state": "complete"
       },
-      "age_seconds": 543.814071
+      "age_seconds": 0.748125
     }
   ],
   "attempt_count": 6,
   "production_count": 6,
   "attempts": [
     {
-      "attempt_id": "attempt-29c375b913fb47179ddcf14a762a22f2",
+      "attempt_id": "attempt-6271a97b0ae54be8943d89317e9cf83a",
       "request_id": "request-2c639ed0f2746bc1563146ecc9da71108f693460f3c55197850a271db0a87aaa",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:23.792518Z",
-      "finished_at": "2026-12-30T09:25:24.060348Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-29c375b913fb47179ddcf14a762a22f2.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-29c375b913fb47179ddcf14a762a22f2.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-29c375b913fb47179ddcf14a762a22f2.jsonl",
+      "started_at": "2026-12-30T11:09:32.967261Z",
+      "finished_at": "2026-12-30T11:09:33.156203Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-6271a97b0ae54be8943d89317e9cf83a.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-6271a97b0ae54be8943d89317e9cf83a.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-6271a97b0ae54be8943d89317e9cf83a.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
     },
     {
-      "attempt_id": "attempt-c14c4533a7e3469b8e5e1642054a2e71",
+      "attempt_id": "attempt-296b846499c5452880b05b1971533081",
       "request_id": "request-dfa63c59a1a8424ec15f5f421aaa1572ab2fcc69c8f9b878627a544b91d792ed",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:25.417670Z",
-      "finished_at": "2026-12-30T09:25:25.644573Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-c14c4533a7e3469b8e5e1642054a2e71.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-c14c4533a7e3469b8e5e1642054a2e71.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-c14c4533a7e3469b8e5e1642054a2e71.jsonl",
+      "started_at": "2026-12-30T11:09:33.846435Z",
+      "finished_at": "2026-12-30T11:09:34.030391Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-296b846499c5452880b05b1971533081.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-296b846499c5452880b05b1971533081.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-296b846499c5452880b05b1971533081.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
     },
     {
-      "attempt_id": "attempt-b37e2aac34804d8ca80f7217b40ee343",
+      "attempt_id": "attempt-3fa031010d27493c834e121f4b20898f",
       "request_id": "request-b601ac6292ad8e872b3cfa8b9d224b76c9bc73facbc970dff403c6b872ad9cf5",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:26.903504Z",
-      "finished_at": "2026-12-30T09:25:27.158736Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-b37e2aac34804d8ca80f7217b40ee343.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-b37e2aac34804d8ca80f7217b40ee343.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-b37e2aac34804d8ca80f7217b40ee343.jsonl",
+      "started_at": "2026-12-30T11:09:34.714628Z",
+      "finished_at": "2026-12-30T11:09:34.887426Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-3fa031010d27493c834e121f4b20898f.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-3fa031010d27493c834e121f4b20898f.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-3fa031010d27493c834e121f4b20898f.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
     },
     {
-      "attempt_id": "attempt-cfabb6b72fac45e6b8538e96aeb7fa35",
+      "attempt_id": "attempt-f85d33c944f94e8e861e8828bb439541",
       "request_id": "request-8848a7e0155a5be6257af97637d9b954f492f0abaf648a0b218d7c24baaa5816",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:28.156265Z",
-      "finished_at": "2026-12-30T09:25:28.381207Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-cfabb6b72fac45e6b8538e96aeb7fa35.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-cfabb6b72fac45e6b8538e96aeb7fa35.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-cfabb6b72fac45e6b8538e96aeb7fa35.jsonl",
+      "started_at": "2026-12-30T11:09:35.570969Z",
+      "finished_at": "2026-12-30T11:09:35.753141Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-f85d33c944f94e8e861e8828bb439541.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-f85d33c944f94e8e861e8828bb439541.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-f85d33c944f94e8e861e8828bb439541.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
     },
     {
-      "attempt_id": "attempt-8f87d6be88ff4dbf8c372a1f97b92bb1",
+      "attempt_id": "attempt-a1736898a98949cf9fa281119b4d2b28",
       "request_id": "request-73cec808b8090ac92516d2fa6c162c4afb9ab0a688892fb97fa2e87900971ea5",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:29.592214Z",
-      "finished_at": "2026-12-30T09:25:29.872182Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-8f87d6be88ff4dbf8c372a1f97b92bb1.jsonl",
+      "started_at": "2026-12-30T11:09:36.504856Z",
+      "finished_at": "2026-12-30T11:09:36.672067Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-a1736898a98949cf9fa281119b4d2b28.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-a1736898a98949cf9fa281119b4d2b28.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-a1736898a98949cf9fa281119b4d2b28.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
     },
     {
-      "attempt_id": "attempt-4083be12a1d941cc97c3f78f220ab998",
+      "attempt_id": "attempt-9e68a445db6e45339cae36d86f4538ca",
       "request_id": "request-91fa4d82527f4cce9b0a532f6484bdf0888ba2a377a3cc01b15e521145f8093b",
       "status": "succeeded",
       "stage": "complete",
-      "started_at": "2026-12-30T09:25:30.915126Z",
-      "finished_at": "2026-12-30T09:25:31.162061Z",
-      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-4083be12a1d941cc97c3f78f220ab998.partial.tif",
-      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-4083be12a1d941cc97c3f78f220ab998.ndvi.tif",
-      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-4083be12a1d941cc97c3f78f220ab998.jsonl",
+      "started_at": "2026-12-30T11:09:37.359457Z",
+      "finished_at": "2026-12-30T11:09:37.539323Z",
+      "temp_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\.attempt-9e68a445db6e45339cae36d86f4538ca.partial.tif",
+      "final_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\outputs\\attempt-9e68a445db6e45339cae36d86f4538ca.ndvi.tif",
+      "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab05\\work\\logs\\attempt-9e68a445db6e45339cae36d86f4538ca.jsonl",
       "error_code": null,
       "error_message": null,
       "reused_from_attempt_id": null
@@ -1782,8 +1782,8 @@
   "interpretation": "States describe recorded observations at their timestamps. Use refresh for new file checks.",
   "snapshot": {
     "file": "catalogue.sqlite",
-    "sha256": "f3ec9e4ffdd318ae091854ad741ac24a91a0459abd79ff02d713c1b597edf3b7",
-    "captured_at": "2026-12-30T09:34:36.398449Z",
+    "sha256": "404175a362a1d07de6a81d3892394ab748b8a6b5f3b292fb683221a669f569fe",
+    "captured_at": "2026-12-30T11:09:39.274415Z",
     "cutoff_note": "Consistent database backup; observation times remain explicit"
   },
   "preview": "preview.png"
