@@ -1,0 +1,38 @@
+{
+  "batch_id": "batch-98fdb52c6ec77777c2aedc8ed999b3e72a130c91ffb9e90bbaccd279075388fe",
+  "launched_attempts": [
+    "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+    "attempt-059485d87777499e9d9b5e2329ac9927"
+  ],
+  "complete": true,
+  "members": [
+    {
+      "member_id": "kasprowy-march-snow-ndsi015",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-185a3d24c76240f6bfd8095a1c53c0c8.jsonl"
+      }
+    },
+    {
+      "member_id": "kasprowy-april-snow-ndsi015",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-059485d87777499e9d9b5e2329ac9927",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-059485d87777499e9d9b5e2329ac9927.jsonl"
+      }
+    }
+  ]
+}

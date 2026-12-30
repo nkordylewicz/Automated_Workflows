@@ -1,0 +1,35 @@
+{
+  "batch_id": "batch-2d9b115747571f77adba0d097a69f0c9a78ed9c695f39833d7cfb791063e9775",
+  "launched_attempts": [],
+  "complete": true,
+  "members": [
+    {
+      "member_id": "kasprowy-march-snow",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-bc4d4933ab5b45e2b26e4a449345004a",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-bc4d4933ab5b45e2b26e4a449345004a.jsonl"
+      }
+    },
+    {
+      "member_id": "kasprowy-april-snow",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-51de3a5ea8774d2db8be2c1e2047b91c",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-51de3a5ea8774d2db8be2c1e2047b91c.jsonl"
+      }
+    }
+  ]
+}
