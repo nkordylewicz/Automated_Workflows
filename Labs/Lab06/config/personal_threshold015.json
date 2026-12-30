@@ -1,0 +1,67 @@
+{
+  "database": "../work/personal/catalogue.sqlite",
+  "workspace": "../work/personal",
+  "max_attempts": 2,
+  "jobs": [
+    {
+      "member_id": "kasprowy-march-snow-ndsi015",
+      "item_id": "S2A_T34UDV_20250319T095648_L2A",
+      "aoi_bbox": [
+        19.97,
+        49.225,
+        20.02,
+        49.25
+      ],
+      "product": "snow_extent",
+      "plugin": "../extensions/snow_extent.py",
+      "parameters": {
+        "ndsi_threshold": 0.15,
+        "red_threshold": 0.2
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "member_id": "kasprowy-april-snow-ndsi015",
+      "item_id": "S2A_T34UDV_20250428T095455_L2A",
+      "aoi_bbox": [
+        19.97,
+        49.225,
+        20.02,
+        49.25
+      ],
+      "product": "snow_extent",
+      "plugin": "../extensions/snow_extent.py",
+      "parameters": {
+        "ndsi_threshold": 0.15,
+        "red_threshold": 0.2
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    }
+  ]
+}

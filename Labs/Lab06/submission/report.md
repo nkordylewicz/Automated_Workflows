@@ -74,7 +74,7 @@ Query 3 in `queries.sql` lists all scientific assessments of one attempt, here t
 
 Question and link to the science plan:
 
-How much did the snow covered area around Kasprowy Wierch in the Tatra Mountains decrease during the spring melt in 2025?
+How much did the snow covered area around Kasprowy Wierch in the Tatra Mountains decrease during the spring melt in 2025? See [science_plan.md](science_plan.md).
 
 Exact commands for acquisition/registration, planning, processing, assessment and report:
 
@@ -89,15 +89,46 @@ python -m eo_processing assess --manifest work/personal/batch.json --minimum-val
 python -m eo_processing report --manifest work/personal/batch.json --out work/personal/report
 ```
 
+The same steps for the changed threshold:
+
+```bash
+python -m eo_processing plan --config config/personal_threshold015.json --out work/personal/threshold015_batch.json
+python -m eo_processing run --manifest work/personal/threshold015_batch.json
+python -m eo_processing assess --manifest work/personal/threshold015_batch.json --minimum-valid-fraction 0.5
+python -m eo_processing report --manifest work/personal/threshold015_batch.json --out work/personal/threshold015_report
+```
+
 Input bundle: manifest path, source item IDs, band list, checksums and where the retained subset files can be accessed:
+
+- Manifest: `submission/evidence/inputs/manifest.json`
+- Source items: S2A_T34UDV_20250319T095648_L2A and S2A_T34UDV_20250428T095455_L2A
+- Bands: green, red, swir16 and scl
+- Checksums: SHA-256 of every file, saved in the manifest
+- Subset files: `submission/evidence/inputs/`
 
 Extension path/version, configuration paths and frozen manifests:
 
+- Extension: `extensions/snow_extent.py`, version 1.0.0
+- Configurations: `config/personal_acquisition.json`, `config/personal_batch.json` and `config/personal_threshold015.json`
+- Frozen manifests: `submission/evidence/manifests/batch.json` and `submission/evidence/manifests/threshold015_batch.json`
+- Reports with JSON evidence: `submission/evidence/report/` and `submission/evidence/threshold015_report/`
+
 Repeat/reuse evidence and changed-request evidence:
+
+**Repeat:** The saved configuration was run again in a new terminal window. It gave exactly the same batch ID and did not create any new attempts, so the existing results were reused.
+
+**Changed request:** The NDSI threshold was changed from 0.4 to 0.15 in `config/personal_threshold015.json`. This created two new requests and two new attempts.
+
+| Date | NDSI threshold | Request ID starts with | Snow area |
+|---|---:|---|---:|
+| 19 March | 0.4 | 61d5fc897b20 | 7.81 km² |
+| 19 March | 0.15 | 741dbcc0aa4a | 7.83 km² |
+| 28 April | 0.4 | 310cbade2af9 | 0.33 km² |
+| 28 April | 0.15 | 387d1029fb94 | 0.51 km² |
 
 Independent check, expected result, measured result and interpretation:
 
-A strong decrease in snow area was expected between March and the end of April. The expected size of the change comes from the scene classification (SCL class 11) supplied with the images, which is produced by a different method.
+Between March and the end of April, a strong decrease in snow cover was expected. The expected size of the change comes from the scene classification (SCL class 11) supplied with the images, which is produced by a different method.
 
 | Snow area | 19 March | 28 April | Decrease |
 |---|---:|---:|---:|
@@ -110,9 +141,19 @@ The calculation itself was checked with `extensions/check_snow_pixels.py`, which
 
 Scientific finding, usable coverage and a suspected false detection or limitation:
 
+**Finding:** The candidate snow area decreased from 7.81 km² on 19 March to 0.33 km² on 28 April 2025, which is a decrease of about 96%. With the lower NDSI threshold the decrease is about 93%, so the strong decrease does not depend on this threshold.
+
+**Usable coverage:** 96.2% in March and 94.5% in April. The two results were not restricted to common valid pixels, but the masked part is much smaller than the measured change.
+
+**Limitation:** Some snow is probably missed. In April the lower threshold increased the area from 0.33 to 0.51 km², which suggests pixels with a mixture of snow and bare ground. The April area is therefore uncertain.
+
 Core verification result:
 
+`check-core` reported version 1.0.0, `identical_to_class_release: true` and no changed files.
+
 Assistance used and how I verified it:
+
+An LLM was used mainly for research, the work plan, generating some code fragments and checking that the task was complete. Its suggestions were verified by asking detailed questions, checking the facts independently in the publication and doing additional research. One suggestion was corrected: the proposed independent check, which only repeated the NDSI calculation, was considered insufficient. A comparison of the expected and measured decrease in snow area was chosen instead, because it answers the research question.
 
 ## Optional debugging clinic
 

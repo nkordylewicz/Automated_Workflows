@@ -86,3 +86,17 @@ FROM scientific_qc_assessments
 WHERE attempt_id='attempt-0781535e43bf4f308fb88e39eda7ae89'
 ORDER BY assessment_id;
 -- Result: two assessments, accepted at 0.5 and rejected at 0.995, with the same measured coverage.
+
+-- 4. How does the NDSI threshold change the snow area on each date?
+-- Run on work/personal/catalogue.sqlite.
+SELECT substr(json_extract(r.normalized_json,'$.inputs.green.lineage.item_id'),12,8) AS date,
+       json_extract(r.normalized_json,'$.parameters.ndsi_threshold') AS ndsi_threshold,
+       ROUND(json_extract(a.receipt_json,'$.metrics.product_metrics.candidate_snow_area_m2')/1e6,2) AS snow_km2,
+       ROUND(json_extract(a.receipt_json,'$.metrics.valid_fraction'),3) AS valid_fraction,
+       q.outcome, substr(a.request_id,9,12) AS request
+FROM processing_attempts AS a
+JOIN processing_requests AS r USING(request_id)
+JOIN latest_scientific_qc AS q USING(attempt_id)
+WHERE a.status='succeeded'
+ORDER BY date, ndsi_threshold DESC;
+-- Result: the threshold hardly changes March (7.81 and 7.83 km2), but April increases from 0.33 to 0.51 km2.

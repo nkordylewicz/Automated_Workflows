@@ -1,0 +1,319 @@
+{
+  "batch_id": "batch-98fdb52c6ec77777c2aedc8ed999b3e72a130c91ffb9e90bbaccd279075388fe",
+  "generated_at": "2026-12-30T15:58:20.325463Z",
+  "members": [
+    {
+      "member_id": "kasprowy-march-snow-ndsi015",
+      "request_id": "request-741dbcc0aa4a13bec2f31c79c7578753fe616b785b31e281a5c92242e7854c3a",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-185a3d24c76240f6bfd8095a1c53c0c8.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+        "paths": {
+          "index": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-185a3d24c76240f6bfd8095a1c53c0c8\\index.tif",
+          "snow": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-185a3d24c76240f6bfd8095a1c53c0c8\\snow.tif",
+          "valid_mask": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-185a3d24c76240f6bfd8095a1c53c0c8\\valid_mask.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              19.97,
+              49.225,
+              20.02,
+              49.25
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              142,
+              185
+            ],
+            "transform": [
+              20,
+              0,
+              425000,
+              0,
+              -20,
+              5455760
+            ]
+          },
+          "layers": {
+            "index": {
+              "filename": "index.tif",
+              "sha256": "e8390ccc867071197a3d6e86cb88bc6e25c354331371bf14387099e10f6c74e2",
+              "size_bytes": 85777
+            },
+            "snow": {
+              "filename": "snow.tif",
+              "sha256": "d2545a413e98d6804da773508ea8b488dc84d8d129f0a69b182e6ca328944e35",
+              "size_bytes": 4664
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "cfb9eddf3620c823b115c07265fbc47cb2b23d824dfaca5648d6f0d2721e6899",
+              "size_bytes": 2658
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 25293,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 0.9620843711698889,
+            "clear_input_pixels": 24334,
+            "cloud_screened": true,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10
+            ],
+            "grid_pixels": 26270,
+            "mask_policy": "scl",
+            "maximum": 0.930747926235199,
+            "mean": 0.7094048857688904,
+            "minimum": -1.1066666841506958,
+            "outside_nominal_range": 4,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_snow_area_m2": 7832400.0,
+              "observed_area_m2": 9733600.0,
+              "snow_fraction_of_observed": 0.8046765842031726
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 25293,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 0,
+              "11": 21458,
+              "2": 959,
+              "3": 0,
+              "4": 222,
+              "5": 2654,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 0.9620843711698889,
+            "valid_pixels": 24334
+          },
+          "request_id": "request-741dbcc0aa4a13bec2f31c79c7578753fe616b785b31e281a5c92242e7854c3a"
+        },
+        "checked_at": "2026-12-30T15:58:20.288864Z"
+      },
+      "rejected_results": [],
+      "product": "snow_extent",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          425000,
+          0,
+          -20,
+          5455760
+        ],
+        "shape": [
+          142,
+          185
+        ],
+        "aoi_bbox": [
+          19.97,
+          49.225,
+          20.02,
+          49.25
+        ]
+      },
+      "qc": {
+        "assessment_id": 3,
+        "request_id": "request-741dbcc0aa4a13bec2f31c79c7578753fe616b785b31e281a5c92242e7854c3a",
+        "attempt_id": "attempt-185a3d24c76240f6bfd8095a1c53c0c8",
+        "assessed_at": "2026-12-30T15:58:17.102245Z",
+        "policy_version": "coverage-range-v1",
+        "policy_json": "{\"minimum_valid_fraction\":0.5,\"outside_nominal_fraction_review\":0.02,\"require_cloud_screening\":true}",
+        "outcome": "accepted",
+        "reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required",
+        "metrics_json": "{\"aoi_pixels\":25293,\"area_convention\":\"projected UTM grid area; pixel centers inside AOI\",\"clear_input_fraction\":0.9620843711698889,\"clear_input_pixels\":24334,\"cloud_screened\":true,\"denominator_or_product_rejected_pixels\":0,\"excluded_scl\":[0,1,2,3,7,8,9,10],\"grid_pixels\":26270,\"mask_policy\":\"scl\",\"maximum\":0.930747926235199,\"mean\":0.7094048857688904,\"minimum\":-1.1066666841506958,\"outside_nominal_range\":4,\"pixel_area_m2\":400.0,\"product_metrics\":{\"candidate_snow_area_m2\":7832400.0,\"observed_area_m2\":9733600.0,\"snow_fraction_of_observed\":0.8046765842031726},\"raw_valid_fraction\":1.0,\"raw_valid_pixels\":25293,\"reflectance_resampling\":\"average; require >=0.999 valid source fraction\",\"scl_counts_in_aoi\":{\"0\":0,\"1\":0,\"10\":0,\"11\":21458,\"2\":959,\"3\":0,\"4\":222,\"5\":2654,\"6\":0,\"7\":0,\"8\":0,\"9\":0},\"scl_resampling\":\"nearest\",\"valid_fraction\":0.9620843711698889,\"valid_pixels\":24334}"
+      }
+    },
+    {
+      "member_id": "kasprowy-april-snow-ndsi015",
+      "request_id": "request-387d1029fb94bb6858f1020f22412764b5eee799f10a221245c9a7c3e2917611",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-059485d87777499e9d9b5e2329ac9927",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\logs\\attempt-059485d87777499e9d9b5e2329ac9927.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-059485d87777499e9d9b5e2329ac9927",
+        "paths": {
+          "index": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-059485d87777499e9d9b5e2329ac9927\\index.tif",
+          "snow": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-059485d87777499e9d9b5e2329ac9927\\snow.tif",
+          "valid_mask": "C:\\Users\\Natalia\\Automated_Workflows\\Labs\\Lab06\\work\\personal\\outputs\\attempt-059485d87777499e9d9b5e2329ac9927\\valid_mask.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-059485d87777499e9d9b5e2329ac9927",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              19.97,
+              49.225,
+              20.02,
+              49.25
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              142,
+              185
+            ],
+            "transform": [
+              20,
+              0,
+              425000,
+              0,
+              -20,
+              5455760
+            ]
+          },
+          "layers": {
+            "index": {
+              "filename": "index.tif",
+              "sha256": "026fda7a4cde4313ebf4780a292fcea7077f51fa71f1a3a4b99a1049716b65d9",
+              "size_bytes": 88179
+            },
+            "snow": {
+              "filename": "snow.tif",
+              "sha256": "30756275f1b113a8e3a77ea5d019f93ceadebdbbe2422699e3d9d91e7937e4c7",
+              "size_bytes": 3722
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "c1d9c504e96f5aef32613bc7ee8e824370dd5a89c586b79a15ea0643260b2405",
+              "size_bytes": 3168
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 25293,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 0.9448859368204642,
+            "clear_input_pixels": 23899,
+            "cloud_screened": true,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10
+            ],
+            "grid_pixels": 26270,
+            "mask_policy": "scl",
+            "maximum": 0.9146311283111572,
+            "mean": -0.3871673047542572,
+            "minimum": -0.6957991123199463,
+            "outside_nominal_range": 0,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_snow_area_m2": 512400.0,
+              "observed_area_m2": 9559600.0,
+              "snow_fraction_of_observed": 0.053600569061467006
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 25293,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 0,
+              "11": 2003,
+              "2": 1305,
+              "3": 0,
+              "4": 17426,
+              "5": 4138,
+              "6": 332,
+              "7": 89,
+              "8": 0,
+              "9": 0
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 0.9448859368204642,
+            "valid_pixels": 23899
+          },
+          "request_id": "request-387d1029fb94bb6858f1020f22412764b5eee799f10a221245c9a7c3e2917611"
+        },
+        "checked_at": "2026-12-30T15:58:20.324610Z"
+      },
+      "rejected_results": [],
+      "product": "snow_extent",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          425000,
+          0,
+          -20,
+          5455760
+        ],
+        "shape": [
+          142,
+          185
+        ],
+        "aoi_bbox": [
+          19.97,
+          49.225,
+          20.02,
+          49.25
+        ]
+      },
+      "qc": {
+        "assessment_id": 4,
+        "request_id": "request-387d1029fb94bb6858f1020f22412764b5eee799f10a221245c9a7c3e2917611",
+        "attempt_id": "attempt-059485d87777499e9d9b5e2329ac9927",
+        "assessed_at": "2026-12-30T15:58:17.194218Z",
+        "policy_version": "coverage-range-v1",
+        "policy_json": "{\"minimum_valid_fraction\":0.5,\"outside_nominal_fraction_review\":0.02,\"require_cloud_screening\":true}",
+        "outcome": "accepted",
+        "reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required",
+        "metrics_json": "{\"aoi_pixels\":25293,\"area_convention\":\"projected UTM grid area; pixel centers inside AOI\",\"clear_input_fraction\":0.9448859368204642,\"clear_input_pixels\":23899,\"cloud_screened\":true,\"denominator_or_product_rejected_pixels\":0,\"excluded_scl\":[0,1,2,3,7,8,9,10],\"grid_pixels\":26270,\"mask_policy\":\"scl\",\"maximum\":0.9146311283111572,\"mean\":-0.3871673047542572,\"minimum\":-0.6957991123199463,\"outside_nominal_range\":0,\"pixel_area_m2\":400.0,\"product_metrics\":{\"candidate_snow_area_m2\":512400.0,\"observed_area_m2\":9559600.0,\"snow_fraction_of_observed\":0.053600569061467006},\"raw_valid_fraction\":1.0,\"raw_valid_pixels\":25293,\"reflectance_resampling\":\"average; require >=0.999 valid source fraction\",\"scl_counts_in_aoi\":{\"0\":0,\"1\":0,\"10\":0,\"11\":2003,\"2\":1305,\"3\":0,\"4\":17426,\"5\":4138,\"6\":332,\"7\":89,\"8\":0,\"9\":0},\"scl_resampling\":\"nearest\",\"valid_fraction\":0.9448859368204642,\"valid_pixels\":23899}"
+      }
+    }
+  ],
+  "counts": {
+    "ready": 0,
+    "complete": 2,
+    "blocked": 0,
+    "unresolved": 0,
+    "failed": 0
+  }
+}
