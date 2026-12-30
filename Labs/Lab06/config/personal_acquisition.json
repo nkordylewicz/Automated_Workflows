@@ -1,17 +1,19 @@
 {
   "aois": {
-    "my_aoi": [
-      19.91,
-      50.04,
-      19.94,
-      50.06
+    "kasprowy": [
+      19.97,
+      49.225,
+      20.02,
+      49.25
     ]
   },
   "item_ids": [
-    "REPLACE_WITH_AN_ITEM_FROM_SEARCH"
+    "S2A_T34UDV_20250319T095648_L2A",
+    "S2A_T34UDV_20250428T095455_L2A"
   ],
   "bands": [
-    "nir",
+    "green",
+    "red",
     "swir16",
     "scl"
   ]

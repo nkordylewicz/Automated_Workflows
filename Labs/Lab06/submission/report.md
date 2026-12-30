@@ -74,7 +74,20 @@ Query 3 in `queries.sql` lists all scientific assessments of one attempt, here t
 
 Question and link to the science plan:
 
+How much did the snow covered area around Kasprowy Wierch in the Tatra Mountains decrease during the spring melt in 2025?
+
 Exact commands for acquisition/registration, planning, processing, assessment and report:
+
+```bash
+python -m eo_processing search --bbox 19.97 49.225 20.02 49.25 --interval 2025-03-01T00:00:00Z/2025-06-30T23:59:59Z --max-items 100 --out work/personal/search_results.json
+python -m eo_processing acquire --config config/personal_acquisition.json --destination work/personal/inputs
+python -m eo_processing init --database work/personal/catalogue.sqlite
+python -m eo_processing register --database work/personal/catalogue.sqlite --bundle work/personal/inputs
+python -m eo_processing plan --config config/personal_batch.json --out work/personal/batch.json
+python -m eo_processing run --manifest work/personal/batch.json
+python -m eo_processing assess --manifest work/personal/batch.json --minimum-valid-fraction 0.5
+python -m eo_processing report --manifest work/personal/batch.json --out work/personal/report
+```
 
 Input bundle: manifest path, source item IDs, band list, checksums and where the retained subset files can be accessed:
 
@@ -83,6 +96,17 @@ Extension path/version, configuration paths and frozen manifests:
 Repeat/reuse evidence and changed-request evidence:
 
 Independent check, expected result, measured result and interpretation:
+
+A strong decrease in snow area was expected between March and the end of April. The expected size of the change comes from the scene classification (SCL class 11) supplied with the images, which is produced by a different method.
+
+| Snow area | 19 March | 28 April | Decrease |
+|---|---:|---:|---:|
+| Expected from SCL | 8.58 km² | 0.80 km² | 91% |
+| Measured by `snow_extent` | 7.81 km² | 0.33 km² | 96% |
+
+Both methods show the same direction and a similar size of change. The product finds less snow on both dates. SCL is a comparison, not ground truth.
+
+The calculation itself was checked with `extensions/check_snow_pixels.py`, which repeats the equation on the raw band values. All 21 compared pixels gave the same NDSI and snow class as the saved maps, so the bands, calibration and equation are used correctly.
 
 Scientific finding, usable coverage and a suspected false detection or limitation:
 
