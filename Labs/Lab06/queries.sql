@@ -55,3 +55,34 @@ FROM processing_attempts
 WHERE status='succeeded' AND json_extract(receipt_json,'$.contract')='optical-product-v1';
 
 -- Add your own question, SQL and interpretation below.
+
+-- 1. Which completed attempts failed the current scientific QC policy?
+SELECT a.attempt_id, a.status AS execution_status, q.outcome,
+       json_extract(q.policy_json,'$.minimum_valid_fraction') AS minimum_valid_fraction,
+       ROUND(json_extract(q.metrics_json,'$.valid_fraction'),4) AS valid_fraction
+FROM processing_attempts AS a
+JOIN latest_scientific_qc AS q USING(attempt_id)
+WHERE a.status='succeeded' AND q.outcome='rejected'
+ORDER BY q.assessment_id;
+-- Result: all 6 demo attempts are rejected at the 0.995 minimum, although their execution succeeded.
+
+-- 2. Which request produced more than one named output?
+SELECT a.request_id, json_extract(r.normalized_json,'$.product.name') AS product,
+       COUNT(DISTINCT o.role) AS outputs, GROUP_CONCAT(DISTINCT o.role) AS roles
+FROM processing_attempts AS a
+JOIN processing_requests AS r USING(request_id)
+JOIN processing_outputs AS o USING(attempt_id)
+GROUP BY a.request_id
+HAVING COUNT(DISTINCT o.role) > 1
+ORDER BY MIN(a.started_at);
+-- Result: all 8 requests have three outputs: index, valid_mask and water.
+
+-- 3. Which scientific assessments were recorded for one attempt?
+-- The attempt below is the river AOI on 5 June.
+SELECT assessment_id, assessed_at, outcome,
+       json_extract(policy_json,'$.minimum_valid_fraction') AS minimum_valid_fraction,
+       ROUND(json_extract(metrics_json,'$.valid_fraction'),4) AS valid_fraction
+FROM scientific_qc_assessments
+WHERE attempt_id='attempt-0781535e43bf4f308fb88e39eda7ae89'
+ORDER BY assessment_id;
+-- Result: two assessments, accepted at 0.5 and rejected at 0.995, with the same measured coverage.
